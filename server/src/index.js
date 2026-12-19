@@ -1,4 +1,4 @@
-// Short Track race server (Cloudflare Worker + Durable Objects).
+// Tapskate race server (Cloudflare Worker + Durable Objects).
 //
 // Each race code (e.g. "KXQT") is one Room. Phones connect with a WebSocket to
 // /room/CODE. The room runs the lobby (names, host, settings), starts races on a
@@ -24,7 +24,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { headers: CORS });
-    if (url.pathname === "/") return json({ ok: true, service: "short-track", time: Date.now() });
+    if (url.pathname === "/") return json({ ok: true, service: "tapskate", time: Date.now() });
 
     // A fresh, unused race code.
     if (url.pathname === "/new") {

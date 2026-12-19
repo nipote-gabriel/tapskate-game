@@ -1,5 +1,5 @@
 {
-  // Short Track race server: one Durable Object ("Room") per race code.
+  // Tapskate race server: one Durable Object ("Room") per race code.
   // The Worker name must match the Worker's name in the Cloudflare dashboard.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "agent-game",

@@ -1,4 +1,4 @@
-# Short Track
+# Tapskate
 
 A mobile-first short track speed skating race in the browser: you against three AI skaters
 on a 108 m oval. Every turn is a left turn, and the turns are where races are won.

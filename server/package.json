@@ -1,7 +1,7 @@
 {
-  "name": "short-track-server",
+  "name": "tapskate-server",
   "version": "1.0.0",
-  "description": "Short Track race server (Cloudflare Worker + Durable Objects)",
+  "description": "Tapskate race server (Cloudflare Worker + Durable Objects)",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"

@@ -1,4 +1,4 @@
-// Short Track: rendering, input and race flow. Physics lives in sim.js.
+// Tapskate: rendering, input and race flow. Physics lives in sim.js.
 (() => {
   const $ = (id) => document.getElementById(id);
   const { L, Lh, R, RINK, P } = Sim;
@@ -630,7 +630,7 @@
     if (srv) params.set("server", srv);
     const url = `${location.origin}${location.pathname}?${params}`;
     try {
-      if (navigator.share) return await navigator.share({ title: "Short Track", text: `Race me! Code ${Online.code}`, url });
+      if (navigator.share) return await navigator.share({ title: "Tapskate", text: `Race me! Code ${Online.code}`, url });
       await navigator.clipboard.writeText(url);
       $("onWait").textContent = "Invite link copied!";
     } catch {}
